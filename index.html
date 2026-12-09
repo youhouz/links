@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ramsi Ferkous — Lunai</title>
+  <meta name="description" content="Fondateur de Lunai. Agents IA pour PME. Designer & développeur.">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #0a0a0a;
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px 60px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .profile {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 20px;
+      border: 2px solid #222;
+      background: #1a1a1a;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      letter-spacing: -0.3px;
+    }
+
+    .role {
+      font-size: 14px;
+      color: #888;
+      margin-bottom: 16px;
+    }
+
+    .bio {
+      font-size: 15px;
+      line-height: 1.55;
+      color: #ccc;
+      max-width: 340px;
+      margin: 0 auto;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .link {
+      display: block;
+      background: #141414;
+      border: 1px solid #222;
+      border-radius: 12px;
+      padding: 18px 20px;
+      text-decoration: none;
+      color: #fff;
+      transition: all 0.2s ease;
+    }
+
+    .link:hover {
+      background: #1a1a1a;
+      border-color: #333;
+      transform: translateY(-1px);
+    }
+
+    .link-title {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .link-desc {
+      font-size: 13px;
+      color: #888;
+      line-height: 1.4;
+    }
+
+    .contact {
+      background: #141414;
+      border: 1px solid #222;
+      border-radius: 12px;
+      padding: 24px 20px;
+    }
+
+    .contact h2 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 16px;
+      text-align: center;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 6px;
+    }
+
+    input, textarea {
+      width: 100%;
+      background: #0a0a0a;
+      border: 1px solid #2a2a2a;
+      border-radius: 8px;
+      padding: 12px 14px;
+      color: #fff;
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #444;
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    button {
+      width: 100%;
+      background: #fff;
+      color: #0a0a0a;
+      border: none;
+      border-radius: 8px;
+      padding: 14px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.2s;
+      margin-top: 6px;
+    }
+
+    button:hover {
+      opacity: 0.9;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 12px;
+      color: #444;
+    }
+
+    .success {
+      display: none;
+      text-align: center;
+      padding: 20px;
+      color: #4ade80;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="profile">
+      <img src="https://avatars.githubusercontent.com/u/6637786?v=4" alt="Ramsi Ferkous" class="avatar">
+      
+      <h1>Ramsi Ferkous</h1>
+      <div class="role">Fondateur de Lunai</div>
+      <p class="bio">
+        Designer & développeur · 12 ans d’expérience<br>
+        Je construis des agents IA qui automatisent vraiment le travail des PME.
+      </p>
+    </div>
+
+    <div class="links">
+      <a href="https://lunai.agency" class="link" target="_blank">
+        <div class="link-title">Lunai</div>
+        <div class="link-desc">Agents IA pour dirigeants de PME · Premier agent en 10 jours</div>
+      </a>
+
+      <a href="https://cal.com/ramsi" class="link" target="_blank">
+        <div class="link-title">Réserver un appel</div>
+        <div class="link-desc">Discovery call de 30 minutes · Gratuit · Sans engagement</div>
+      </a>
+
+      <a href="https://rya.design" class="link" target="_blank">
+        <div class="link-title">RYA.DESIGN</div>
+        <div class="link-desc">Studio design & développement · Sites, apps et produits</div>
+      </a>
+
+      <a href="https://rya.design/formations" class="link" target="_blank">
+        <div class="link-title">Formations</div>
+        <div class="link-desc">Apprendre à construire avec l’IA</div>
+      </a>
+
+      <a href="https://lunai.agency/ramsi-ferkous" class="link" target="_blank">
+        <div class="link-title">Mon parcours</div>
+        <div class="link-desc">De la banlieue à Head of Design chez BNP, puis Lunai</div>
+      </a>
+
+      <a href="https://www.linkedin.com/in/uxdesigner-/" class="link" target="_blank">
+        <div class="link-title">LinkedIn</div>
+        <div class="link-desc">28 000 abonnés</div>
+      </a>
+
+      <a href="https://github.com/youhouz" class="link" target="_blank">
+        <div class="link-title">GitHub</div>
+        <div class="link-desc">Code & projets</div>
+      </a>
+    </div>
+
+    <div class="contact">
+      <h2>Me contacter</h2>
+      <form action="https://formspree.io/f/xanypqyj" method="POST" id="contact-form">
+        <div class="form-group">
+          <label for="name">Nom</label>
+          <input type="text" id="name" name="name" required placeholder="Ton nom">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="ton@email.com">
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required placeholder="Ton message..."></textarea>
+        </div>
+        <button type="submit">Envoyer</button>
+      </form>
+      <div class="success" id="success">Message envoyé. Je te réponds vite.</div>
+    </div>
+
+    <div class="footer">
+      Lunai · Paris
+    </div>
+  </div>
+
+  <script>
+    const form = document.getElementById('contact-form');
+    const success = document.getElementById('success');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: data,
+          headers: { 'Accept': 'application/json' }
+        });
+        
+        if (response.ok) {
+          form.style.display = 'none';
+          success.style.display = 'block';
+        } else {
+          alert('Erreur. Réessaie ou écris-moi directement.');
+        }
+      } catch (err) {
+        alert('Erreur réseau. Réessaie.');
+      }
+    });
+  </script>
+</body>
+</html>
